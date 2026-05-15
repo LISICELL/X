@@ -108,7 +108,7 @@ function showFinalImageAndVoice() {
     img.id = 'final-image';
     img.style.cssText = `
         position: fixed;
-        bottom: 6%;
+        bottom: 30%;
         right: 20%;
         transform: none;
         width: 200px;
